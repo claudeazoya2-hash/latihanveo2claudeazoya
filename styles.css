@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1c2433;
+}
+
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: white;
+  padding: 3rem 0 2rem;
+}
+
+header h1 {
+  margin: 0 0 .5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+header p {
+  margin: 0;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.search-panel {
+  margin: -1.5rem auto 2rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-panel label {
+  font-weight: 600;
+}
+
+.search-panel input {
+  flex: 1;
+  min-width: 200px;
+  padding: .95rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.hospital-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 44px rgba(15, 23, 42, 0.12);
+}
+
+.card h2 {
+  margin: 0 0 .5rem;
+  font-size: 1.3rem;
+}
+
+.card p {
+  margin: .5rem 0;
+  line-height: 1.6;
+}
+
+.card .meta {
+  display: grid;
+  gap: .5rem;
+  margin-top: 1rem;
+  font-size: .95rem;
+  color: #4b5563;
+}
+
+footer {
+  padding: 2rem 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 600px) {
+  .search-panel {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
